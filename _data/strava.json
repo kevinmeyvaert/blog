@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T11:45:52Z",
+  "last_updated": "2026-11-30T13:19:13Z",
   "athlete": {
     "id": 37171291,
     "id_str": "37171291",
@@ -39,18 +39,18 @@
     },
     "recent_run_totals": {
       "count": 17,
-      "distance": 216754.9,
-      "moving_time": 59139,
-      "elapsed_time": 59230,
-      "elevation_gain": 501.0,
+      "distance": 211761.09999999998,
+      "moving_time": 57533,
+      "elapsed_time": 57624,
+      "elevation_gain": 502.0,
       "achievement_count": 12
     },
     "all_run_totals": {
-      "count": 1986,
-      "distance": 20443715.199999996,
-      "moving_time": 5720599,
-      "elapsed_time": 5892972,
-      "elevation_gain": 29465.300000000017
+      "count": 1987,
+      "distance": 20456748.699999996,
+      "moving_time": 5724128,
+      "elapsed_time": 5896501,
+      "elevation_gain": 29491.300000000017
     },
     "recent_swim_totals": {
       "count": 0,
@@ -75,11 +75,11 @@
       "elevation_gain": 450.8
     },
     "ytd_run_totals": {
-      "count": 247,
-      "distance": 2699901,
-      "moving_time": 756735.0,
-      "elapsed_time": 763854.0,
-      "elevation_gain": 6417.0
+      "count": 248,
+      "distance": 2712934,
+      "moving_time": 760264.0,
+      "elapsed_time": 767383.0,
+      "elevation_gain": 6443.0
     },
     "ytd_swim_totals": {
       "count": 0,
@@ -90,6 +90,65 @@
     }
   },
   "activities": [
+    {
+      "resource_state": 2,
+      "athlete": {
+        "id": 37171291,
+        "id_str": "37171291",
+        "resource_state": 1
+      },
+      "name": "Namiddagloop",
+      "distance": 13033.5,
+      "moving_time": 3529,
+      "elapsed_time": 3529,
+      "total_elevation_gain": 26.0,
+      "type": "Run",
+      "sport_type": "Run",
+      "workout_type": null,
+      "device_name": "Garmin Forerunner 570",
+      "tags": [],
+      "id": 21168451294,
+      "id_str": "21168451294",
+      "start_date": "2026-11-29T15:36:04Z",
+      "start_date_local": "2026-11-29T16:36:04Z",
+      "timezone": "(GMT+01:00) Europe/Brussels",
+      "utc_offset": 3600.0,
+      "achievement_count": 0,
+      "kudos_count": 3,
+      "comment_count": 1,
+      "athlete_count": 1,
+      "photo_count": 0,
+      "trainer": false,
+      "commute": false,
+      "manual": false,
+      "private": false,
+      "visibility": "everyone",
+      "flagged": false,
+      "gear_id": null,
+      "average_speed": 3.693,
+      "max_speed": 5.26,
+      "average_cadence": 82.8,
+      "average_watts": 340.0,
+      "max_watts": 424,
+      "weighted_average_watts": 341,
+      "device_watts": true,
+      "kilojoules": 1199.9,
+      "has_heartrate": true,
+      "average_heartrate": 143.4,
+      "max_heartrate": 170.0,
+      "heartrate_opt_out": false,
+      "display_hide_heartrate_option": true,
+      "elev_high": 10.0,
+      "elev_low": -1.6,
+      "upload_id": 22339033166,
+      "upload_id_str": "22339033166",
+      "external_id": "garmin_ping_664594187883",
+      "from_accepted_tag": false,
+      "pr_count": 0,
+      "total_photo_count": 0,
+      "has_kudoed": false,
+      "suffer_score": 29.0
+    },
     {
       "resource_state": 2,
       "athlete": {
@@ -33448,7 +33507,7 @@
       "achievement_count": 4,
       "kudos_count": 29,
       "comment_count": 0,
-      "athlete_count": 31,
+      "athlete_count": 30,
       "photo_count": 0,
       "trainer": false,
       "commute": false,
@@ -115554,6 +115613,13 @@
         "total_time": 17460,
         "total_elevation": 186,
         "activity_count": 5
+      },
+      {
+        "week": "2026-W48",
+        "total_distance": 13033.5,
+        "total_time": 3529,
+        "total_elevation": 26.0,
+        "activity_count": 1
       }
     ],
     "monthly": [
@@ -116224,10 +116290,10 @@
       },
       {
         "month": "2026-11",
-        "total_distance": 237161.9,
-        "total_time": 73781,
-        "total_elevation": 752,
-        "activity_count": 18
+        "total_distance": 250195.4,
+        "total_time": 77310,
+        "total_elevation": 778,
+        "activity_count": 19
       }
     ]
   }
