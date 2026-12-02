@@ -1,0 +1,20 @@
+{% assign values = include.values | split: "," %}
+{% assign max = 0 %}
+{% for v in values %}{% assign n = v | plus: 0 %}{% if n > max %}{% assign max = n %}{% endif %}{% endfor %}
+{% assign axis = include.axis | split: "," %}
+<figure class="ww-chart">
+  <div class="ww-bars" role="img" aria-label="{{ include.alt }}">
+    {% for v in values %}
+    {% assign n = v | plus: 0 %}
+    {% assign h = n | times: 100.0 | divided_by: max %}
+    <span class="ww-bar{% if n == max %} ww-bar--peak{% endif %}" style="height: {{ h }}%">{% if n == max %}<b>{{ include.peak_label | default: n }}</b>{% endif %}</span>
+    {% endfor %}
+    {% if include.avg %}
+    {% assign a = include.avg | plus: 0 %}
+    {% assign ah = a | times: 100.0 | divided_by: max %}
+    <span class="ww-avg" style="bottom: {{ ah }}%"><span>{{ include.avg_label }}</span></span>
+    {% endif %}
+  </div>
+  <div class="ww-axis">{% for label in axis %}<span>{{ label }}</span>{% endfor %}</div>
+  <figcaption>{{ include.caption }}</figcaption>
+</figure>

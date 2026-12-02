@@ -1,0 +1,58 @@
+<style>
+  .ww-chart { margin: 1.5rem 0; }
+  .ww-bars {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    gap: 3px;
+    height: 200px;
+    padding-top: 1.5rem;
+    border-bottom: 1px solid var(--color-text-primary);
+  }
+  .ww-bar {
+    position: relative;
+    flex: 1;
+    min-height: 2px;
+    background: var(--color-border-primary);
+  }
+  .ww-bar--peak { background: var(--color-text-primary); }
+  .ww-bar b {
+    position: absolute;
+    bottom: 100%;
+    right: 0;
+    padding-bottom: 4px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+  }
+  .ww-avg {
+    position: absolute;
+    left: 0;
+    right: 0;
+    border-top: 1px dashed var(--color-text-muted);
+  }
+  .ww-avg span {
+    position: absolute;
+    left: 0;
+    bottom: 2px;
+    padding-right: 6px;
+    font-size: 0.75rem;
+    color: var(--color-text-muted);
+    background: var(--color-bg-primary);
+  }
+  .ww-axis {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 6px;
+    font-size: 0.75rem;
+    color: var(--color-text-muted);
+  }
+  .ww-chart figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    font-style: italic;
+    color: var(--color-text-muted);
+  }
+  @media (max-width: 600px) {
+    .ww-bars { gap: 2px; height: 160px; }
+  }
+</style>
