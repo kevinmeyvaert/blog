@@ -3,7 +3,7 @@
     "page": 1,
     "pages": 1,
     "per_page": 100,
-    "items": 27,
+    "items": 28,
     "urls": {}
   },
   "src": "es",
@@ -236,6 +236,70 @@
           "Rock"
         ],
         "styles": []
+      },
+      "rating": 0,
+      "notes": ""
+    },
+    {
+      "id": 37335729,
+      "resource_url": "https://api.discogs.com/users/kevinmeyvaert/wants/37335729",
+      "date_added": "2026-12-03T01:28:38-08:00",
+      "basic_information": {
+        "id": 37335729,
+        "master_id": 4225071,
+        "master_url": "https://api.discogs.com/masters/4225071",
+        "resource_url": "https://api.discogs.com/releases/37335729",
+        "title": "Blizzard",
+        "year": 2026,
+        "formats": [
+          {
+            "name": "Vinyl",
+            "qty": "1",
+            "descriptions": [
+              "LP",
+              "Album"
+            ]
+          }
+        ],
+        "artists": [
+          {
+            "name": "Dove Ellis",
+            "anv": "",
+            "join": "",
+            "role": "",
+            "tracks": "",
+            "id": 15798567,
+            "resource_url": "https://api.discogs.com/artists/15798567"
+          }
+        ],
+        "labels": [
+          {
+            "name": "Black Butter Records",
+            "catno": "BB308LP",
+            "entity_type": "1",
+            "entity_type_name": "Label",
+            "id": 202465,
+            "resource_url": "https://api.discogs.com/labels/202465"
+          },
+          {
+            "name": "AMF Records (3)",
+            "catno": "BB308LP",
+            "entity_type": "1",
+            "entity_type_name": "Label",
+            "id": 1165048,
+            "resource_url": "https://api.discogs.com/labels/1165048"
+          }
+        ],
+        "thumb": "https://i.discogs.com/WlzMlUS_0_IZ0vNs1VTlPB5UWuBk3Dkz3RrQTsKz2Ck/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MzM1/NzI5LTE3Nzg3NTg0/NzMtMjY0NS5qcGVn.jpeg",
+        "cover_image": "https://i.discogs.com/LJSTf9lOrQqwKFnfU_rXHH53iY9AKA97s3C0a-t22lU/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MzM1/NzI5LTE3Nzg3NTg0/NzMtMjY0NS5qcGVn.jpeg",
+        "genres": [
+          "Rock",
+          "Folk, World, & Country"
+        ],
+        "styles": [
+          "Alternative Rock",
+          "Indie Rock"
+        ]
       },
       "rating": 0,
       "notes": ""
@@ -550,6 +614,63 @@
         "styles": [
           "New Wave",
           "Indie Rock"
+        ]
+      },
+      "rating": 0,
+      "notes": ""
+    },
+    {
+      "id": 38099127,
+      "resource_url": "https://api.discogs.com/users/kevinmeyvaert/wants/38099127",
+      "date_added": "2026-12-03T01:28:22-08:00",
+      "basic_information": {
+        "id": 38099127,
+        "master_id": 4308123,
+        "master_url": "https://api.discogs.com/masters/4308123",
+        "resource_url": "https://api.discogs.com/releases/38099127",
+        "title": "Cannonball",
+        "year": 2026,
+        "formats": [
+          {
+            "name": "Vinyl",
+            "qty": "1",
+            "descriptions": [
+              "LP",
+              "Album"
+            ],
+            "text": "Black Eco Mix Vinyl"
+          }
+        ],
+        "artists": [
+          {
+            "name": "Man/Woman/Chainsaw",
+            "anv": "",
+            "join": "",
+            "role": "",
+            "tracks": "",
+            "id": 15427356,
+            "resource_url": "https://api.discogs.com/artists/15427356"
+          }
+        ],
+        "labels": [
+          {
+            "name": "Fiction Records",
+            "catno": "5030126",
+            "entity_type": "1",
+            "entity_type_name": "Label",
+            "id": 5810,
+            "resource_url": "https://api.discogs.com/labels/5810"
+          }
+        ],
+        "thumb": "https://i.discogs.com/oDVRFYrcdDyEAx3W6CDN0rxgtHmoyXYVkWBPibjmxQ8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDk5/MTI3LTE3ODk1NTc2/NzUtMTE0OS5qcGVn.jpeg",
+        "cover_image": "https://i.discogs.com/jD7GIYln9SoP_Nnh6wN_VEH5aMvJkCW4k0-ljc-TF7c/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDk5/MTI3LTE3ODk1NTc2/NzUtMTE0OS5qcGVn.jpeg",
+        "genres": [
+          "Rock"
+        ],
+        "styles": [
+          "Art Rock",
+          "Indie Rock",
+          "Post Rock"
         ]
       },
       "rating": 0,
@@ -929,6 +1050,61 @@
       "notes": ""
     },
     {
+      "id": 38211069,
+      "resource_url": "https://api.discogs.com/users/kevinmeyvaert/wants/38211069",
+      "date_added": "2026-12-03T01:27:03-08:00",
+      "basic_information": {
+        "id": 38211069,
+        "master_id": 4321752,
+        "master_url": "https://api.discogs.com/masters/4321752",
+        "resource_url": "https://api.discogs.com/releases/38211069",
+        "title": "It Goes On",
+        "year": 2026,
+        "formats": [
+          {
+            "name": "Vinyl",
+            "qty": "1",
+            "descriptions": [
+              "LP",
+              "Album",
+              "Stereo"
+            ]
+          }
+        ],
+        "artists": [
+          {
+            "name": "Westside Cowboy",
+            "anv": "",
+            "join": "",
+            "role": "",
+            "tracks": "",
+            "id": 15728823,
+            "resource_url": "https://api.discogs.com/artists/15728823"
+          }
+        ],
+        "labels": [
+          {
+            "name": "Island Records",
+            "catno": "5795203",
+            "entity_type": "1",
+            "entity_type_name": "Label",
+            "id": 8377,
+            "resource_url": "https://api.discogs.com/labels/8377"
+          }
+        ],
+        "thumb": "https://i.discogs.com/tj6YTZOWqbkNoPLLQgjiiDTDXBTfkp5sXLlYwQEAT48/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MjEx/MDY5LTE3ODczMjY3/OTktNDIwOC5qcGVn.jpeg",
+        "cover_image": "https://i.discogs.com/gtZ61iXT6N7auDvHQkWQZZ9cwcnXeTivOcanW37dn1M/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MjEx/MDY5LTE3ODczMjY3/OTktNDIwOC5qcGVn.jpeg",
+        "genres": [
+          "Rock"
+        ],
+        "styles": [
+          "Indie Rock"
+        ]
+      },
+      "rating": 0,
+      "notes": ""
+    },
+    {
       "id": 1961094,
       "resource_url": "https://api.discogs.com/users/kevinmeyvaert/wants/1961094",
       "date_added": "2025-12-06T01:27:54-08:00",
@@ -1116,71 +1292,6 @@
           "Hip Hop",
           "Drum n Bass",
           "UK Garage"
-        ]
-      },
-      "rating": 0,
-      "notes": ""
-    },
-    {
-      "id": 31724039,
-      "resource_url": "https://api.discogs.com/users/kevinmeyvaert/wants/31724039",
-      "date_added": "2025-11-03T06:22:32-08:00",
-      "basic_information": {
-        "id": 31724039,
-        "master_id": 3602906,
-        "master_url": "https://api.discogs.com/masters/3602906",
-        "resource_url": "https://api.discogs.com/releases/31724039",
-        "title": "Come And See",
-        "year": 2024,
-        "formats": [
-          {
-            "name": "Vinyl",
-            "qty": "1",
-            "descriptions": [
-              "LP",
-              "Album",
-              "Limited Edition"
-            ],
-            "text": "Oxblood"
-          }
-        ],
-        "artists": [
-          {
-            "name": "Gurriers",
-            "anv": "",
-            "join": "",
-            "role": "",
-            "tracks": "",
-            "id": 13529416,
-            "resource_url": "https://api.discogs.com/artists/13529416"
-          }
-        ],
-        "labels": [
-          {
-            "name": "No Filter (2)",
-            "catno": "NOFI001LP",
-            "entity_type": "1",
-            "entity_type_name": "Label",
-            "id": 3831827,
-            "resource_url": "https://api.discogs.com/labels/3831827"
-          },
-          {
-            "name": "No Filter (2)",
-            "catno": "NOFI001LPX",
-            "entity_type": "1",
-            "entity_type_name": "Label",
-            "id": 3831827,
-            "resource_url": "https://api.discogs.com/labels/3831827"
-          }
-        ],
-        "thumb": "https://i.discogs.com/owp_P1EYXcuMcDwQWukNC6Gz6UVqKhBfrFT1AdcydiA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzI0/MDM5LTE3MjY0NzE1/NzItMTkwNi5qcGVn.jpeg",
-        "cover_image": "https://i.discogs.com/2N1OIKCKaib2FSyi7O258aow5K56J8uzfILtTV2hwnY/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzI0/MDM5LTE3MjY0NzE1/NzItMTkwNi5qcGVn.jpeg",
-        "genres": [
-          "Rock"
-        ],
-        "styles": [
-          "Post-Punk",
-          "Shoegaze"
         ]
       },
       "rating": 0,
@@ -1532,66 +1643,6 @@
         ],
         "styles": [
           "Alternative Rock"
-        ]
-      },
-      "rating": 0,
-      "notes": ""
-    },
-    {
-      "id": 23608436,
-      "resource_url": "https://api.discogs.com/users/kevinmeyvaert/wants/23608436",
-      "date_added": "2025-11-03T06:22:18-08:00",
-      "basic_information": {
-        "id": 23608436,
-        "master_id": 2682152,
-        "master_url": "https://api.discogs.com/masters/2682152",
-        "resource_url": "https://api.discogs.com/releases/23608436",
-        "title": "Up And Away",
-        "year": 2022,
-        "formats": [
-          {
-            "name": "Vinyl",
-            "qty": "1",
-            "descriptions": [
-              "LP",
-              "Album",
-              "Limited Edition",
-              "Stereo"
-            ],
-            "text": "Blue"
-          }
-        ],
-        "artists": [
-          {
-            "name": "Σtella",
-            "anv": "",
-            "join": "",
-            "role": "",
-            "tracks": "",
-            "id": 3686664,
-            "resource_url": "https://api.discogs.com/artists/3686664"
-          }
-        ],
-        "labels": [
-          {
-            "name": "Sub Pop",
-            "catno": "SP 1483",
-            "entity_type": "1",
-            "entity_type_name": "Label",
-            "id": 77343,
-            "resource_url": "https://api.discogs.com/labels/77343"
-          }
-        ],
-        "thumb": "https://i.discogs.com/6U94MIezOSWyZyuwXdA9J3zs8oKvc9U5Jl6nP1lb3Aw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjA4/NDM2LTE2NTU0OTc5/OTYtNTExOS5qcGVn.jpeg",
-        "cover_image": "https://i.discogs.com/aTyWhDZgxaKiwbfj4DRHAZr8EtpulGaBaj2p4MxwSSo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjA4/NDM2LTE2NTU0OTc5/OTYtNTExOS5qcGVn.jpeg",
-        "genres": [
-          "Rock",
-          "Pop",
-          "Folk, World, & Country"
-        ],
-        "styles": [
-          "Indie Pop",
-          "Folk Rock"
         ]
       },
       "rating": 0,
