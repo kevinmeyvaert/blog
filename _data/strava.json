@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T04:05:27Z",
+  "last_updated": "2026-12-05T11:44:05Z",
   "athlete": {
     "id": 37171291,
     "id_str": "37171291",
@@ -38,19 +38,19 @@
       "elevation_gain": 1111.2
     },
     "recent_run_totals": {
-      "count": 19,
-      "distance": 238734.8,
-      "moving_time": 64692,
-      "elapsed_time": 64787,
-      "elevation_gain": 557.0,
+      "count": 20,
+      "distance": 245790.6,
+      "moving_time": 66674,
+      "elapsed_time": 66769,
+      "elevation_gain": 569.0,
       "achievement_count": 15
     },
     "all_run_totals": {
-      "count": 1990,
-      "distance": 20490773.299999993,
-      "moving_time": 5733230,
-      "elapsed_time": 5905607,
-      "elevation_gain": 29561.300000000014
+      "count": 1991,
+      "distance": 20497829.09999999,
+      "moving_time": 5735212,
+      "elapsed_time": 5907589,
+      "elevation_gain": 29573.300000000014
     },
     "recent_swim_totals": {
       "count": 0,
@@ -75,11 +75,11 @@
       "elevation_gain": 450.8
     },
     "ytd_run_totals": {
-      "count": 251,
-      "distance": 2746959,
-      "moving_time": 769366.0,
-      "elapsed_time": 776489.0,
-      "elevation_gain": 6513.0
+      "count": 252,
+      "distance": 2754015,
+      "moving_time": 771348.0,
+      "elapsed_time": 778471.0,
+      "elevation_gain": 6525.0
     },
     "ytd_swim_totals": {
       "count": 0,
@@ -97,14 +97,73 @@
         "id_str": "37171291",
         "resource_state": 1
       },
-      "name": "Namiddagloop",
+      "name": "leeg",
+      "distance": 7055.8,
+      "moving_time": 1982,
+      "elapsed_time": 1982,
+      "total_elevation_gain": 12.0,
+      "type": "Run",
+      "sport_type": "Run",
+      "workout_type": 0,
+      "device_name": "Garmin Forerunner 570",
+      "tags": [],
+      "id": 21227727679,
+      "id_str": "21227727679",
+      "start_date": "2026-12-04T15:53:58Z",
+      "start_date_local": "2026-12-04T16:53:58Z",
+      "timezone": "(GMT+01:00) Europe/Brussels",
+      "utc_offset": 3600.0,
+      "achievement_count": 0,
+      "kudos_count": 0,
+      "comment_count": 0,
+      "athlete_count": 1,
+      "photo_count": 0,
+      "trainer": false,
+      "commute": false,
+      "manual": false,
+      "private": false,
+      "visibility": "everyone",
+      "flagged": false,
+      "gear_id": null,
+      "average_speed": 3.56,
+      "max_speed": 4.78,
+      "average_cadence": 81.7,
+      "average_watts": 322.8,
+      "max_watts": 413,
+      "weighted_average_watts": 321,
+      "device_watts": true,
+      "kilojoules": 639.8,
+      "has_heartrate": true,
+      "average_heartrate": 131.5,
+      "max_heartrate": 164.0,
+      "heartrate_opt_out": false,
+      "display_hide_heartrate_option": true,
+      "elev_high": 9.2,
+      "elev_low": 3.4,
+      "upload_id": 22399281142,
+      "upload_id_str": "22399281142",
+      "external_id": "garmin_ping_667090856987",
+      "from_accepted_tag": false,
+      "pr_count": 0,
+      "total_photo_count": 0,
+      "has_kudoed": false,
+      "suffer_score": 9.0
+    },
+    {
+      "resource_state": 2,
+      "athlete": {
+        "id": 37171291,
+        "id_str": "37171291",
+        "resource_state": 1
+      },
+      "name": "3 x 2500m tempo",
       "distance": 12364.5,
       "moving_time": 3281,
       "elapsed_time": 3281,
       "total_elevation_gain": 15.0,
       "type": "Run",
       "sport_type": "Run",
-      "workout_type": null,
+      "workout_type": 0,
       "device_name": "Garmin Forerunner 570",
       "tags": [],
       "id": 21216417915,
@@ -115793,10 +115852,10 @@
       },
       {
         "week": "2026-W48",
-        "total_distance": 47058.1,
-        "total_time": 12631,
-        "total_elevation": 96,
-        "activity_count": 4
+        "total_distance": 54113.9,
+        "total_time": 14613,
+        "total_elevation": 108,
+        "activity_count": 5
       }
     ],
     "monthly": [
@@ -116474,10 +116533,10 @@
       },
       {
         "month": "2026-12",
-        "total_distance": 34024.6,
-        "total_time": 9102,
-        "total_elevation": 70,
-        "activity_count": 3
+        "total_distance": 41080.4,
+        "total_time": 11084,
+        "total_elevation": 82,
+        "activity_count": 4
       }
     ]
   }
