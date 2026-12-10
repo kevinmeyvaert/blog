@@ -1,15 +1,24 @@
 {
-  "last_updated": "2026-12-09T16:19:17Z",
+  "last_updated": "2026-12-10T17:56:57Z",
   "ward_name": "Ward",
   "period_start": "2026-03-24",
   "activities": [
     {
+      "activity_id": 21298437310,
+      "name": "tempoblokken naar complete meltdown",
+      "date": "2026-12-10T15:42:06Z",
+      "distance": 12018.6,
+      "moving_time": 3293,
+      "kudos_count": 1,
+      "ward_kudoed": false
+    },
+    {
       "activity_id": 21286628701,
-      "name": "Namiddagloop",
+      "name": "herstel",
       "date": "2026-12-09T15:38:45Z",
       "distance": 7036.1,
       "moving_time": 1965,
-      "kudos_count": 0,
+      "kudos_count": 1,
       "ward_kudoed": false
     },
     {
@@ -18,7 +27,7 @@
       "date": "2026-12-08T14:52:40Z",
       "distance": 14272.8,
       "moving_time": 3725,
-      "kudos_count": 5,
+      "kudos_count": 6,
       "ward_kudoed": false
     },
     {
@@ -1724,8 +1733,8 @@
     }
   ],
   "summary": {
-    "total_runs": 191,
+    "total_runs": 192,
     "ward_kudos": 136,
-    "loyalty_pct": 71.2
+    "loyalty_pct": 70.8
   }
 }
