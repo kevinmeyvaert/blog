@@ -1,8 +1,17 @@
 {
-  "last_updated": "2026-12-11T19:17:04Z",
+  "last_updated": "2026-12-12T17:57:32Z",
   "ward_name": "Ward",
   "period_start": "2026-03-24",
   "activities": [
+    {
+      "activity_id": 21320332660,
+      "name": "ndl",
+      "date": "2026-12-12T14:29:49Z",
+      "distance": 12083.7,
+      "moving_time": 3113,
+      "kudos_count": 3,
+      "ward_kudoed": false
+    },
     {
       "activity_id": 21298437310,
       "name": "tempoblokken naar complete meltdown",
@@ -1733,8 +1742,8 @@
     }
   ],
   "summary": {
-    "total_runs": 192,
+    "total_runs": 193,
     "ward_kudos": 136,
-    "loyalty_pct": 70.8
+    "loyalty_pct": 70.5
   }
 }
