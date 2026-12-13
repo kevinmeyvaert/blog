@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T17:57:32Z",
+  "last_updated": "2026-12-13T17:21:03Z",
   "athlete": {
     "id": 37171291,
     "id_str": "37171291",
@@ -38,11 +38,11 @@
       "elevation_gain": 1111.2
     },
     "recent_run_totals": {
-      "count": 21,
-      "distance": 247878.59999999998,
-      "moving_time": 67217,
-      "elapsed_time": 67318,
-      "elevation_gain": 576.0,
+      "count": 22,
+      "distance": 259962.3,
+      "moving_time": 70330,
+      "elapsed_time": 70431,
+      "elevation_gain": 611.0,
       "achievement_count": 17
     },
     "all_run_totals": {
@@ -114,7 +114,7 @@
       "timezone": "(GMT+01:00) Europe/Brussels",
       "utc_offset": 3600.0,
       "achievement_count": 1,
-      "kudos_count": 3,
+      "kudos_count": 4,
       "comment_count": 0,
       "athlete_count": 1,
       "photo_count": 0,
