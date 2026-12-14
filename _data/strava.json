@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T17:21:03Z",
+  "last_updated": "2026-12-14T18:56:17Z",
   "athlete": {
     "id": 37171291,
     "id_str": "37171291",
@@ -38,11 +38,11 @@
       "elevation_gain": 1111.2
     },
     "recent_run_totals": {
-      "count": 22,
-      "distance": 259962.3,
-      "moving_time": 70330,
-      "elapsed_time": 70431,
-      "elevation_gain": 611.0,
+      "count": 21,
+      "distance": 241925.49999999997,
+      "moving_time": 65293,
+      "elapsed_time": 65303,
+      "elevation_gain": 563.0,
       "achievement_count": 17
     },
     "all_run_totals": {
