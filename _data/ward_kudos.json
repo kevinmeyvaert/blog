@@ -1,15 +1,24 @@
 {
-  "last_updated": "2026-12-18T09:22:55Z",
+  "last_updated": "2026-12-19T09:01:45Z",
   "ward_name": "Ward",
   "period_start": "2026-03-24",
   "activities": [
+    {
+      "activity_id": 21387949590,
+      "name": "Namiddagloop",
+      "date": "2026-12-18T13:35:51Z",
+      "distance": 7048.5,
+      "moving_time": 2023,
+      "kudos_count": 3,
+      "ward_kudoed": false
+    },
     {
       "activity_id": 21378054679,
       "name": "Namiddagloop",
       "date": "2026-12-17T14:46:13Z",
       "distance": 12618.6,
       "moving_time": 3315,
-      "kudos_count": 3,
+      "kudos_count": 4,
       "ward_kudoed": false
     },
     {
@@ -1769,8 +1778,8 @@
     }
   ],
   "summary": {
-    "total_runs": 196,
+    "total_runs": 197,
     "ward_kudos": 136,
-    "loyalty_pct": 69.4
+    "loyalty_pct": 69
   }
 }
