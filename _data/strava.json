@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T09:46:51Z",
+  "last_updated": "2026-12-24T10:02:42Z",
   "athlete": {
     "id": 37171291,
     "id_str": "37171291",
@@ -39,18 +39,18 @@
     },
     "recent_run_totals": {
       "count": 20,
-      "distance": 221079.59999999998,
-      "moving_time": 59337,
-      "elapsed_time": 59347,
-      "elevation_gain": 565.0,
-      "achievement_count": 10
+      "distance": 212633.5,
+      "moving_time": 57206,
+      "elapsed_time": 57216,
+      "elevation_gain": 536.0,
+      "achievement_count": 8
     },
     "all_run_totals": {
-      "count": 2003,
-      "distance": 20629108.699999988,
-      "moving_time": 5770326,
-      "elapsed_time": 5942709,
-      "elevation_gain": 29921.30000000001
+      "count": 2004,
+      "distance": 20636237.799999986,
+      "moving_time": 5772276,
+      "elapsed_time": 5944659,
+      "elevation_gain": 29940.30000000001
     },
     "recent_swim_totals": {
       "count": 0,
@@ -75,11 +75,11 @@
       "elevation_gain": 450.8
     },
     "ytd_run_totals": {
-      "count": 264,
-      "distance": 2885294,
-      "moving_time": 806462.0,
-      "elapsed_time": 813591.0,
-      "elevation_gain": 6873.0
+      "count": 265,
+      "distance": 2892423,
+      "moving_time": 808412.0,
+      "elapsed_time": 815541.0,
+      "elevation_gain": 6892.0
     },
     "ytd_swim_totals": {
       "count": 0,
@@ -90,6 +90,65 @@
     }
   },
   "activities": [
+    {
+      "resource_state": 2,
+      "athlete": {
+        "id": 37171291,
+        "id_str": "37171291",
+        "resource_state": 1
+      },
+      "name": "Namiddagloop",
+      "distance": 7129.1,
+      "moving_time": 1950,
+      "elapsed_time": 1950,
+      "total_elevation_gain": 19.0,
+      "type": "Run",
+      "sport_type": "Run",
+      "workout_type": null,
+      "device_name": "Garmin Forerunner 570",
+      "tags": [],
+      "id": 21444616812,
+      "id_str": "21444616812",
+      "start_date": "2026-12-23T14:52:27Z",
+      "start_date_local": "2026-12-23T15:52:27Z",
+      "timezone": "(GMT+01:00) Europe/Brussels",
+      "utc_offset": 3600.0,
+      "achievement_count": 0,
+      "kudos_count": 5,
+      "comment_count": 0,
+      "athlete_count": 1,
+      "photo_count": 0,
+      "trainer": false,
+      "commute": false,
+      "manual": false,
+      "private": false,
+      "visibility": "everyone",
+      "flagged": false,
+      "gear_id": null,
+      "average_speed": 3.656,
+      "max_speed": 4.52,
+      "average_cadence": 82.7,
+      "average_watts": 332.7,
+      "max_watts": 449,
+      "weighted_average_watts": 331,
+      "device_watts": true,
+      "kilojoules": 649.2,
+      "has_heartrate": true,
+      "average_heartrate": 144.9,
+      "max_heartrate": 164.0,
+      "heartrate_opt_out": false,
+      "display_hide_heartrate_option": true,
+      "elev_high": 16.0,
+      "elev_low": 5.6,
+      "upload_id": 22619485019,
+      "upload_id_str": "22619485019",
+      "external_id": "garmin_ping_676639902500",
+      "from_accepted_tag": false,
+      "pr_count": 0,
+      "total_photo_count": 0,
+      "has_kudoed": false,
+      "suffer_score": 18.0
+    },
     {
       "resource_state": 2,
       "athlete": {
@@ -93339,7 +93398,7 @@
       "start_date_local": "2020-12-20T15:51:30Z",
       "timezone": "(GMT+01:00) Europe/Brussels",
       "utc_offset": 3600.0,
-      "achievement_count": 12,
+      "achievement_count": 13,
       "kudos_count": 7,
       "comment_count": 0,
       "athlete_count": 1,
@@ -93362,7 +93421,7 @@
       "upload_id_str": "4804692947",
       "external_id": "9D4A48B8-7753-44D3-98A2-C614EE368F4A-activity.fit",
       "from_accepted_tag": false,
-      "pr_count": 11,
+      "pr_count": 12,
       "total_photo_count": 0,
       "has_kudoed": false
     },
@@ -93919,7 +93978,7 @@
       "start_date_local": "2020-12-04T12:09:37Z",
       "timezone": "(GMT+01:00) Europe/Brussels",
       "utc_offset": 3600.0,
-      "achievement_count": 7,
+      "achievement_count": 8,
       "kudos_count": 10,
       "comment_count": 0,
       "athlete_count": 1,
@@ -94174,7 +94233,7 @@
       "start_date_local": "2020-11-28T11:47:30Z",
       "timezone": "(GMT+01:00) Europe/Brussels",
       "utc_offset": 3600.0,
-      "achievement_count": 3,
+      "achievement_count": 4,
       "kudos_count": 11,
       "comment_count": 0,
       "athlete_count": 1,
@@ -94197,7 +94256,7 @@
       "upload_id_str": "4704155719",
       "external_id": "A298E1BF-5CD6-44EF-ABC4-888EAC80E602-activity.fit",
       "from_accepted_tag": false,
-      "pr_count": 3,
+      "pr_count": 4,
       "total_photo_count": 0,
       "has_kudoed": false
     },
@@ -94224,7 +94283,7 @@
       "start_date_local": "2020-11-26T11:59:44Z",
       "timezone": "(GMT+01:00) Europe/Brussels",
       "utc_offset": 3600.0,
-      "achievement_count": 3,
+      "achievement_count": 4,
       "kudos_count": 9,
       "comment_count": 0,
       "athlete_count": 1,
@@ -95623,7 +95682,7 @@
       "start_date_local": "2020-10-20T17:01:57Z",
       "timezone": "(GMT+01:00) Europe/Brussels",
       "utc_offset": 7200.0,
-      "achievement_count": 7,
+      "achievement_count": 8,
       "kudos_count": 3,
       "comment_count": 0,
       "athlete_count": 1,
@@ -95873,7 +95932,7 @@
       "start_date_local": "2020-10-13T16:36:08Z",
       "timezone": "(GMT+01:00) Europe/Brussels",
       "utc_offset": 7200.0,
-      "achievement_count": 1,
+      "achievement_count": 2,
       "kudos_count": 5,
       "comment_count": 0,
       "athlete_count": 1,
@@ -96023,7 +96082,7 @@
       "start_date_local": "2020-10-09T17:07:05Z",
       "timezone": "(GMT+01:00) Europe/Brussels",
       "utc_offset": 7200.0,
-      "achievement_count": 1,
+      "achievement_count": 2,
       "kudos_count": 6,
       "comment_count": 0,
       "athlete_count": 1,
@@ -96046,7 +96105,7 @@
       "upload_id_str": "4464016702",
       "external_id": "64600B83-36C1-4175-BDD2-63AE594E7159-activity.fit",
       "from_accepted_tag": false,
-      "pr_count": 0,
+      "pr_count": 1,
       "total_photo_count": 0,
       "has_kudoed": false
     },
@@ -112109,7 +112168,7 @@
       "start_date_local": "2019-02-25T17:29:58Z",
       "timezone": "(GMT+01:00) Europe/Brussels",
       "utc_offset": 3600.0,
-      "achievement_count": 5,
+      "achievement_count": 6,
       "kudos_count": 1,
       "comment_count": 0,
       "athlete_count": 1,
@@ -112132,7 +112191,7 @@
       "upload_id_str": "2318188644",
       "external_id": "8E9AFE81-7C9B-4BEF-AA74-3C414868AA12",
       "from_accepted_tag": false,
-      "pr_count": 2,
+      "pr_count": 3,
       "total_photo_count": 0,
       "has_kudoed": false
     },
@@ -116581,10 +116640,10 @@
       },
       {
         "week": "2026-W51",
-        "total_distance": 7334.5,
-        "total_time": 1927,
-        "total_elevation": 26.0,
-        "activity_count": 1
+        "total_distance": 14463.6,
+        "total_time": 3877,
+        "total_elevation": 45,
+        "activity_count": 2
       }
     ],
     "monthly": [
@@ -117262,10 +117321,10 @@
       },
       {
         "month": "2026-12",
-        "total_distance": 172360,
-        "total_time": 46198,
-        "total_elevation": 430,
-        "activity_count": 16
+        "total_distance": 179489.1,
+        "total_time": 48148,
+        "total_elevation": 449,
+        "activity_count": 17
       }
     ]
   }
