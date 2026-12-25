@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T10:02:42Z",
+  "last_updated": "2026-12-25T10:09:23Z",
   "athlete": {
     "id": 37171291,
     "id_str": "37171291",
@@ -39,18 +39,18 @@
     },
     "recent_run_totals": {
       "count": 20,
-      "distance": 212633.5,
-      "moving_time": 57206,
-      "elapsed_time": 57216,
-      "elevation_gain": 536.0,
+      "distance": 207593.7,
+      "moving_time": 55690,
+      "elapsed_time": 55700,
+      "elevation_gain": 524.0,
       "achievement_count": 8
     },
     "all_run_totals": {
-      "count": 2004,
-      "distance": 20636237.799999986,
-      "moving_time": 5772276,
-      "elapsed_time": 5944659,
-      "elevation_gain": 29940.30000000001
+      "count": 2005,
+      "distance": 20644259.49999998,
+      "moving_time": 5774377,
+      "elapsed_time": 5946760,
+      "elevation_gain": 29968.30000000001
     },
     "recent_swim_totals": {
       "count": 0,
@@ -75,11 +75,11 @@
       "elevation_gain": 450.8
     },
     "ytd_run_totals": {
-      "count": 265,
-      "distance": 2892423,
-      "moving_time": 808412.0,
-      "elapsed_time": 815541.0,
-      "elevation_gain": 6892.0
+      "count": 266,
+      "distance": 2900445,
+      "moving_time": 810513.0,
+      "elapsed_time": 817642.0,
+      "elevation_gain": 6920.0
     },
     "ytd_swim_totals": {
       "count": 0,
@@ -90,6 +90,65 @@
     }
   },
   "activities": [
+    {
+      "resource_state": 2,
+      "athlete": {
+        "id": 37171291,
+        "id_str": "37171291",
+        "resource_state": 1
+      },
+      "name": "Namiddagloop",
+      "distance": 8021.7,
+      "moving_time": 2101,
+      "elapsed_time": 2101,
+      "total_elevation_gain": 28.0,
+      "type": "Run",
+      "sport_type": "Run",
+      "workout_type": null,
+      "device_name": "Garmin Forerunner 570",
+      "tags": [],
+      "id": 21455573046,
+      "id_str": "21455573046",
+      "start_date": "2026-12-24T14:00:40Z",
+      "start_date_local": "2026-12-24T15:00:40Z",
+      "timezone": "(GMT+01:00) Europe/Brussels",
+      "utc_offset": 3600.0,
+      "achievement_count": 0,
+      "kudos_count": 5,
+      "comment_count": 0,
+      "athlete_count": 1,
+      "photo_count": 0,
+      "trainer": false,
+      "commute": false,
+      "manual": false,
+      "private": false,
+      "visibility": "everyone",
+      "flagged": false,
+      "gear_id": null,
+      "average_speed": 3.818,
+      "max_speed": 4.82,
+      "average_cadence": 83.7,
+      "average_watts": 345.4,
+      "max_watts": 452,
+      "weighted_average_watts": 347,
+      "device_watts": true,
+      "kilojoules": 725.7,
+      "has_heartrate": true,
+      "average_heartrate": 154.5,
+      "max_heartrate": 177.0,
+      "heartrate_opt_out": false,
+      "display_hide_heartrate_option": true,
+      "elev_high": 9.8,
+      "elev_low": 2.0,
+      "upload_id": 22630600012,
+      "upload_id_str": "22630600012",
+      "external_id": "garmin_ping_677113643645",
+      "from_accepted_tag": false,
+      "pr_count": 0,
+      "total_photo_count": 0,
+      "has_kudoed": false,
+      "suffer_score": 42.0
+    },
     {
       "resource_state": 2,
       "athlete": {
@@ -116640,10 +116699,10 @@
       },
       {
         "week": "2026-W51",
-        "total_distance": 14463.6,
-        "total_time": 3877,
-        "total_elevation": 45,
-        "activity_count": 2
+        "total_distance": 22485.3,
+        "total_time": 5978,
+        "total_elevation": 73,
+        "activity_count": 3
       }
     ],
     "monthly": [
@@ -117321,10 +117380,10 @@
       },
       {
         "month": "2026-12",
-        "total_distance": 179489.1,
-        "total_time": 48148,
-        "total_elevation": 449,
-        "activity_count": 17
+        "total_distance": 187510.80000000002,
+        "total_time": 50249,
+        "total_elevation": 477,
+        "activity_count": 18
       }
     ]
   }
