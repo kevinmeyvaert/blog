@@ -1,15 +1,24 @@
 {
-  "last_updated": "2026-12-29T10:43:40Z",
+  "last_updated": "2026-12-30T10:30:53Z",
   "ward_name": "Ward",
   "period_start": "2026-03-24",
   "activities": [
+    {
+      "activity_id": 21510589227,
+      "name": "12 x 400m",
+      "date": "2026-12-29T15:01:19Z",
+      "distance": 13429.8,
+      "moving_time": 3555,
+      "kudos_count": 6,
+      "ward_kudoed": false
+    },
     {
       "activity_id": 21483983312,
       "name": "heerlie",
       "date": "2026-12-27T11:11:38Z",
       "distance": 18056.1,
       "moving_time": 5025,
-      "kudos_count": 9,
+      "kudos_count": 10,
       "ward_kudoed": false
     },
     {
@@ -1832,8 +1841,8 @@
     }
   ],
   "summary": {
-    "total_runs": 203,
+    "total_runs": 204,
     "ward_kudos": 136,
-    "loyalty_pct": 67
+    "loyalty_pct": 66.7
   }
 }

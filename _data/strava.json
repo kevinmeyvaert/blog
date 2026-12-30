@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T10:43:40Z",
+  "last_updated": "2026-12-30T10:30:52Z",
   "athlete": {
     "id": 37171291,
     "id_str": "37171291",
@@ -39,18 +39,18 @@
     },
     "recent_run_totals": {
       "count": 20,
-      "distance": 212631.8,
-      "moving_time": 57254,
-      "elapsed_time": 57264,
-      "elevation_gain": 553.0,
-      "achievement_count": 11
+      "distance": 211444.09999999998,
+      "moving_time": 56966,
+      "elapsed_time": 56976,
+      "elevation_gain": 565.0,
+      "achievement_count": 10
     },
     "all_run_totals": {
-      "count": 2007,
-      "distance": 20669380.49999998,
-      "moving_time": 5781382,
-      "elapsed_time": 5953765,
-      "elevation_gain": 30044.30000000001
+      "count": 2008,
+      "distance": 20682810.299999982,
+      "moving_time": 5784937,
+      "elapsed_time": 5957320,
+      "elevation_gain": 30089.30000000001
     },
     "recent_swim_totals": {
       "count": 0,
@@ -75,11 +75,11 @@
       "elevation_gain": 450.8
     },
     "ytd_run_totals": {
-      "count": 268,
-      "distance": 2925566,
-      "moving_time": 817518.0,
-      "elapsed_time": 824647.0,
-      "elevation_gain": 6996.0
+      "count": 269,
+      "distance": 2938996,
+      "moving_time": 821073.0,
+      "elapsed_time": 828202.0,
+      "elevation_gain": 7041.0
     },
     "ytd_swim_totals": {
       "count": 0,
@@ -90,6 +90,65 @@
     }
   },
   "activities": [
+    {
+      "resource_state": 2,
+      "athlete": {
+        "id": 37171291,
+        "id_str": "37171291",
+        "resource_state": 1
+      },
+      "name": "12 x 400m",
+      "distance": 13429.8,
+      "moving_time": 3555,
+      "elapsed_time": 3555,
+      "total_elevation_gain": 45.0,
+      "type": "Run",
+      "sport_type": "Run",
+      "workout_type": 0,
+      "device_name": "Garmin Forerunner 570",
+      "tags": [],
+      "id": 21510589227,
+      "id_str": "21510589227",
+      "start_date": "2026-12-29T14:01:19Z",
+      "start_date_local": "2026-12-29T15:01:19Z",
+      "timezone": "(GMT+01:00) Europe/Brussels",
+      "utc_offset": 3600.0,
+      "achievement_count": 0,
+      "kudos_count": 6,
+      "comment_count": 1,
+      "athlete_count": 1,
+      "photo_count": 0,
+      "trainer": false,
+      "commute": false,
+      "manual": false,
+      "private": false,
+      "visibility": "everyone",
+      "flagged": false,
+      "gear_id": null,
+      "average_speed": 3.778,
+      "max_speed": 6.3,
+      "average_cadence": 84.1,
+      "average_watts": 335.6,
+      "max_watts": 515,
+      "weighted_average_watts": 341,
+      "device_watts": true,
+      "kilojoules": 1193.1,
+      "has_heartrate": true,
+      "average_heartrate": 158.2,
+      "max_heartrate": 181.0,
+      "heartrate_opt_out": false,
+      "display_hide_heartrate_option": true,
+      "elev_high": 9.4,
+      "elev_low": -2.4,
+      "upload_id": 22686602326,
+      "upload_id_str": "22686602326",
+      "external_id": "garmin_ping_679558686515",
+      "from_accepted_tag": false,
+      "pr_count": 0,
+      "total_photo_count": 0,
+      "has_kudoed": false,
+      "suffer_score": 78.0
+    },
     {
       "resource_state": 2,
       "athlete": {
@@ -114,7 +173,7 @@
       "timezone": "(GMT+01:00) Europe/Brussels",
       "utc_offset": 3600.0,
       "achievement_count": 3,
-      "kudos_count": 9,
+      "kudos_count": 10,
       "comment_count": 0,
       "athlete_count": 1,
       "photo_count": 0,
@@ -9759,7 +9818,7 @@
       "achievement_count": 9,
       "kudos_count": 42,
       "comment_count": 3,
-      "athlete_count": 49,
+      "athlete_count": 48,
       "photo_count": 0,
       "trainer": false,
       "commute": false,
@@ -116824,10 +116883,10 @@
       },
       {
         "week": "2026-W52",
-        "total_distance": 18056.1,
-        "total_time": 5025,
-        "total_elevation": 39.0,
-        "activity_count": 1
+        "total_distance": 31485.899999999998,
+        "total_time": 8580,
+        "total_elevation": 84,
+        "activity_count": 2
       }
     ],
     "monthly": [
@@ -117505,10 +117564,10 @@
       },
       {
         "month": "2026-12",
-        "total_distance": 212631.8,
-        "total_time": 57254,
-        "total_elevation": 553,
-        "activity_count": 20
+        "total_distance": 226061.6,
+        "total_time": 60809,
+        "total_elevation": 598,
+        "activity_count": 21
       }
     ]
   }
