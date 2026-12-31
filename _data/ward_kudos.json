@@ -1,15 +1,24 @@
 {
-  "last_updated": "2026-12-30T10:30:53Z",
+  "last_updated": "2026-12-31T10:30:54Z",
   "ward_name": "Ward",
   "period_start": "2026-03-24",
   "activities": [
+    {
+      "activity_id": 21523862739,
+      "name": "Nat z2",
+      "date": "2026-12-30T16:23:30Z",
+      "distance": 7145.4,
+      "moving_time": 2079,
+      "kudos_count": 3,
+      "ward_kudoed": false
+    },
     {
       "activity_id": 21510589227,
       "name": "12 x 400m",
       "date": "2026-12-29T15:01:19Z",
       "distance": 13429.8,
       "moving_time": 3555,
-      "kudos_count": 6,
+      "kudos_count": 7,
       "ward_kudoed": false
     },
     {
@@ -1841,8 +1850,8 @@
     }
   ],
   "summary": {
-    "total_runs": 204,
+    "total_runs": 205,
     "ward_kudos": 136,
-    "loyalty_pct": 66.7
+    "loyalty_pct": 66.3
   }
 }
